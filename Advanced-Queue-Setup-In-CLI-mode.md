@@ -1,4 +1,3 @@
-# Advanced Queue Setup In CLI mode
 To optimize the performance of your Mailchimp integration we recommended running the queue in CLI mode.
 First define a constant in your config file
     `define('DISABLE_WP_HTTP_WORKER', true);`
