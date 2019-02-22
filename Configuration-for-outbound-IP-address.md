@@ -1,6 +1,3 @@
-# Configuration for outbound IP address
-
-
 ## Background 
 
 Generally lots of hosts that use CPANEL or WHM etc. have 2 IP addresses. PHP CURL uses the first known IP, and this feature allows developers to specify the IP addressed used to communicate with Akamai. 
