@@ -1,5 +1,3 @@
-# Filter on newsletter field
-
 The purpose of this option is to allow developers to create a function that controls the HTML for the checkbox found on the checkout page. This function is purely cosmetic. 
 
 `We provide a developer filter hook called "mailchimp_woocommerce_newsletter_field" which will provide the arguments of ($checkbox_html, $status, $label)`
