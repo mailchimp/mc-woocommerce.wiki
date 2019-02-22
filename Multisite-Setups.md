@@ -1,5 +1,3 @@
-# Multisite Setups 
-
 The Mailchimp for WooCommerce supports WordPress Multisites and below are a few things to note.
 
 *  Each site that has the plugin installed is a separate connection to Mailchimp.
