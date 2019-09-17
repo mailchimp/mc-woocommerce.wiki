@@ -1,4 +1,4 @@
-### Please consult a developer if you are not comfortable editing and writing PHP code yourself.
+**Please consult a developer if you are not comfortable editing and writing PHP code yourself.**
 
 Here, we give an **EXAMPLE** of how someone could add a custom merge tag into Mailchimp by extending our plugin's capabilities. 
 
