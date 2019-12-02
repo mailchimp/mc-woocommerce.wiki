@@ -2,7 +2,7 @@
 
 This setting has been deprecated and is no longer required to optimize anything related to the queue system. We've since moved our queue to use the Action Scheduler which is a highly optimized system to run queued jobs in Wordpress.
 
-If you had the constant MAILCHIMP_DISABLE_QUEUE set to true, it's completely safe (and recommended) that you remove the define('MAILCHIMP_DISABLE_QUEUE', true); call, which is most likely to have been placed on your `wp-config.php` file.
+If you had the constant MAILCHIMP_DISABLE_QUEUE set to true, it's completely safe (and recommended) that you remove the `define('MAILCHIMP_DISABLE_QUEUE', true);` call, which is most likely to have been placed on your `wp-config.php` file.
 
 ### Versions prior to 2.3
 
