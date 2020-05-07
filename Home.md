@@ -6,12 +6,12 @@ Before getting started, verify you are using the most up to date [plugin version
 
 #### Issues
 ##### My Store Isn't Syncing
-* Your server might not have `WP CRON` enabled. Please enable it or use the CLI version. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode)
+* Your server might not have `WP CRON` enabled. Enable it or use the CLI option. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode)
 * Your server is using a cache. REDIS, MEMCACHED etc. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Using-Caches)
 * Your server might need to address shared hosting environment issues. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Configuration-for-outbound-IP-address)
 * Your server might be getting blocked by the API gateway Akamai. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Troubleshooting-CURL-Errors)
 
 ##### The sync is taking a long time to complete
-* For light traffic stores, it might be related to the WP CRON not being triggered by normal traffic. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/WP-CRON-scheduler)
+* For light traffic sites, WP CRON might not being triggered enough by normal traffic. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/WP-CRON-scheduler)
 * Use the CLI version. This is the recommended approach for any larger store. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode).
-* High volume stores should consider using the Action Scheduler's high volume configuration. [docs](https://actionscheduler.org/perf/).
+* High volume stores should consider using the Action Scheduler's high volume option. [docs](https://actionscheduler.org/perf/).
