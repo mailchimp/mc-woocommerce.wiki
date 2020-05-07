@@ -13,5 +13,5 @@ Before getting started, verify you are using the most up to date [plugin version
 
 ##### The sync is taking a long time to complete
 * For light traffic sites, WP CRON might not being triggered enough by normal traffic. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/WP-CRON-scheduler)
-* Use the CLI version. This is the recommended approach for any larger store. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode).
+* Using the CLI version is the recommended approach for any larger store. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode).
 * High volume stores should consider using the Action Scheduler's high volume option. [docs](https://actionscheduler.org/perf/).
