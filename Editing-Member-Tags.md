@@ -5,7 +5,7 @@ When a user is being synced, by default, Mailchimp for Woocommerce adds to the m
 Example 1: add one and remove one additional tag
 
 ```
-function my_tags($tags) {
+function my_tags($tags, $email) {
     $new_tags =  array(
         array(
             'name' => '<<tag-to-add>>',
@@ -19,7 +19,7 @@ function my_tags($tags) {
     return array_merge($tags, $new_tags);
 }
 
-add_filter('mailchimp_user_tags', 'my_tags', 10, 1);
+add_filter('mailchimp_user_tags', 'my_tags', 10, 2);
 ```
 
 Example 2: Remove one tag, previously added to the user
