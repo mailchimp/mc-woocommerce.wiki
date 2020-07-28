@@ -1,0 +1,18 @@
+When an order is being submitted, you can alter the values being submitted adding a custom filter which will use any values you specify. 
+Please test in a development or staging environment before releasing to production to be sure of the results.
+
+```
+/**
+ * @param array $merge_tags
+ * @param MailChimp_WooCommerce_Order $order
+ * @return array
+ */
+function mailchimp_custom_order_merge_tags($merge_tags, $order) {
+    /// add whatever you want to the merge tags
+    $merge_tags['WHATEVER'] = 'value you want';
+
+    return $merge_tags;
+}
+
+add_filter('mailchimp_get_ecommerce_merge_tags', 'mailchimp_custom_order_merge_tags', 10, 2);
+```
