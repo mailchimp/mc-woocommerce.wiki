@@ -17,3 +17,22 @@ function custom_cookie_callback_function($cookie_name) {
 
 add_filter( 'mailchimp_allowed_to_use_cookie', 'custom_cookie_callback_function', 10, 1 );
 ```
+
+## Cookies are stored for 30 days.
+
+
+### mailchimp_user_email
+
+This is the shopper’s email address. We use this to track cart data and also allow for Mailchimp to send the shopper back to your site to reload the cart from any device and make sure the cart is populated correctly.
+
+### mailchimp_landing_site
+
+This is the “first page” the customer lands on.
+
+### mailchimp.cart.previous_email
+
+This is for the use case that the customer “had” an email saved in the session, but then changed it. We use this for deleting old cart data, and starting fresh.
+
+### mailchimp.cart.current_email
+
+This is the shoppers current email in session, to be compared against the “previous email” – but is directly related to the mailchimp_user_email.
