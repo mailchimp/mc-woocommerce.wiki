@@ -4,7 +4,7 @@ The addition of this filter was in response to support requests that would like 
 
 ##### Usage
 ```
-function mailchimp_should_add_script_on_this_page($merge_vars, $user) {
+function mailchimp_should_add_script_on_this_page() {
     return true;
 }
 
