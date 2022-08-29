@@ -1,8 +1,8 @@
 [Mailchimp for WooCommerce](https://wordpress.org/plugins/mailchimp-for-woocommerce/) is a plugin for WordPress, and that syncs e-commerce data between Mailchimp and WooCommerce. 
 
-This wiki is designed to address advanced workflows and features available for developers, and also provide a path to resolving the most common issues we see in the forums.
+This Wiki is designed to address advanced workflows and features available for developers, and also provide a path to resolving the most common issues we see in the forums.
 
-Before getting started, verify you are using the most up-to-date [plugin version](https://wordpress.org/plugins/mailchimp-for-woocommerce/)](https://wordpress.org/plugins/mailchimp-for-woocommerce/).
+Before getting started, verify you are using the most up-to-date [plugin version](https://wordpress.org/plugins/mailchimp-for-woocommerce/).
 
 ### Issues
 #### My store isn't syncing
