@@ -1,6 +1,6 @@
 It is now possible to edit the member tags array using the `mailchimp_user_tags` filter.
 
-When a user is being synced, by default, Mailchimp for Woocommerce adds to the member/customer any tag(s) configured on Audience Settings page. If a developer wants to add or remove tags, it is possible to edit the tags array adding code to themes or plugins, as follows.
+When a user is being synced, by default, Mailchimp for Woocommerce adds to the member/customer any tag(s) configured on an Audience's settings page. If a developer wants to add or remove tags, it is possible to edit the tags array by adding code to themes or plugins, as follows.
 
 Example 1: add one and remove one additional tag
 

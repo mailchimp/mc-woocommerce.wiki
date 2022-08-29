@@ -2,7 +2,7 @@ WooCommerce for Mailchimp supports i18n (Internationalization and localization).
 
 This method of translation involves making changes to what is called the POT files (Portable Object files). The POT file for a particular plugin gives the user the ability to translate every single string of text found in the plugin.
 
-## How to Translate vie POT file?
+## How to translate via POT file?
 1. Download an editor such as [Poedit](https://poedit.net/) which is a translation editor compatible with POT files.
 1. Navigate to the WooCommerce for Mailchimp plugin languages directory
 1. Download mailchimp-woocomerce.pot
@@ -13,7 +13,7 @@ This method of translation involves making changes to what is called the POT fil
 1. Upload both the .po and .mo files to the languages directory of the plugin.
 1. Change site language in WordPress to the desired Language
 
-For more documentation on this subject, please visit the [Wordpress Codex](https://developer.wordpress.org/plugins/internationalization/localization/).
+For more documentation on this subject, please visit the [WordPress Codex](https://developer.wordpress.org/plugins/internationalization/localization/).
 
 ***
 

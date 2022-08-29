@@ -1,4 +1,4 @@
-Some sites with less traffic might need to configure a cron job that runs every minute in order to simulate traffic on the server to activate the WP CRON scheduled events. You may do so by adding the following to your CPanel or CRONTAB, which ever your host allows.
+Some sites with less traffic might need to configure a cron job that runs every minute to simulate traffic on the server to activate the WP CRON scheduled events. You may do so by adding the following to your CPanel or CRONTAB, whichever your host allows.
 
 `*/1 * * * * wget -q -O - https://site.com/wp-cron.php?doing_wp_cron`
 

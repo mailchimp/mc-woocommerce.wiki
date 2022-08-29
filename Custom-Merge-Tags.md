@@ -2,9 +2,9 @@
 
 Here, we give an **EXAMPLE** of how someone could add a custom merge tag into Mailchimp by extending our plugin's capabilities. 
 
-The data format for some MC merge tags have validations to consider. In case of a phone number, it has to be a string. The way to cast a property to a string in PHP is: `(string) $whatever_variable;`.
+The data format for some MC merge tags has validations to consider. In the case of a phone number, it has to be a string. The way to cast a property to a string in PHP is: `(string) $whatever_variable;`.
 
-Please keep in mind that `get_user_birthday` is NOT a real filter, but meant to show you a very quick example on how to add dynamic data to your Mailchimp Audience. You may add as many merge tags as your list is configured to use. 
+Please keep in mind that `get_user_birthday` is NOT a real filter, but is meant to show you a very quick example of how to add dynamic data to your Mailchimp Audience. You may add as many merge tags as your list is configured to use. 
 
 ## BIRTHDAY
 

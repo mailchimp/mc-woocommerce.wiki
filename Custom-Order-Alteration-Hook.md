@@ -1,6 +1,6 @@
-For store owners who need to use custom order statuses and financial statuses to trigger Mailchimp automations, you can use this filter to change the order details right before submission. Please note this is a very advanced filter and should be tested in a development or staging environment before using in production. 
+For store owners who need to use custom order statuses and financial statuses to trigger Mailchimp Automations, you can use this filter to change the order details right before submission. Please note this is a very advanced filter and should be tested in a development or staging environment before using it in production. 
 
-This is a simple example of how to use this function - use at your own risk.
+This is a simple example of how to use this function - use it at your own risk.
 
 ```
 /**

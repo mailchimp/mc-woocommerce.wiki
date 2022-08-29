@@ -1,4 +1,5 @@
-When an order is being submitted, you can alter the values being submitted adding a custom filter which will use any values you specify. 
+When an order is being submitted, you can alter the values being submitted by adding a custom filter that will use any values you specify. 
+
 Please test in a development or staging environment before releasing to production to be sure of the results.
 
 ```
