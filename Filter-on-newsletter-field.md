@@ -24,15 +24,15 @@ add_filter('mailchimp_woocommerce_newsletter_field', 'mailchimp_filter_for_check
 
 ## My Account Page Hook
 
-When a customer has an account, visiting their profile, you can render a new label, or you can even alter the returned HTML to display. Please note this will only show when a customer is NOT currently subscribed, giving them an opportunity to subscribe to your list. In order to unsubscribe, the customer must explicitly click an `unsubscribe` link from a campaign coming from Mailchimp.
+When a customer has an account, visiting their profile, you can render a new label, or you can even alter the returned HTML to display.
 
 ```
-function mailchimp_filter_for_my_account_field ($checkbox_html, $status, $label) {
-    $new_label = "Would you like to subscribe to our newsletter, please and thank you?";
-    return str_ireplace( $label, $new_label, $checkbox_html );
+ffunction mailchimp_filter_for_my_account_field ($mailchimp_my_account_html, $mailchimp_user_subscription_status) {
+    $mailchimp_my_account_html= 'edit radio buttons html here'; // default html file is under mc-woocommerce/public/partials/mailchimp-woocommerce-my-account.php
+    return $mailchimp_my_account_html;
 }
 
-add_filter('mailchimp_woocommerce_my_account_field', 'mailchimp_filter_for_my_account_field', 10, 3);
+add_filter('mailchimp_woocommerce_my_account_field', 'mailchimp_filter_for_my_account_field', 10, 2);
 ```
 
 ## Admin Overrides
