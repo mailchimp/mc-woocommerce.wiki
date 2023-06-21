@@ -1,10 +1,14 @@
-If the error "Mailchimp for Woocommerce has not added the webhook to Mailchimp" displays, it could be related to several situations with your hosting environment. Don't worry; data is still flowing from your store to Mailchimp. 
+## Mailchimp for WooCommerce: Webhook Setup Error
 
-This error relates to a plugin feature that keeps customers' subscriber status in Mailchimp in sync with your store. This feature works in the background with webhooks between your server and Mailchimp, but navigating directly to the customer profile will update their current status as well.
+If you encounter the error message "Mailchimp for Woocommerce has not added the webhook to Mailchimp", it could be due to several issues with your hosting environment. Despite this error, data continues to be transferred from your store to Mailchimp.
 
-- Ensure you have the latest plugin version and are running the minimum required versions of [WordPress](https://wordpress.org/about/requirements/), [WooCommerce, and PHP](https://woocommerce.com/document/server-requirements/).
-- Once that's completed, enable 'Remote diagnostics' from the 'Settings' tab of the plugin. Every few hours, we will attempt to reactivate the webhook remotely.
-- If the error doesn't go away in a few days, your hosting provider or firewall service may be blocking access coming from the Mailchimp servers that are trying to verify your webhook. Since we do not have any access to your hosting environment we're unable to verify ourselves. Please get with your site host to see if they notice anything getting blocked that's coming to this endpoint: `wp-json/mailchimp-for-woocommerce/v1/member-sync`
-- Another possible issue is that server-side caching might be getting in the way of these being set up. To test, temporarily disable your caching plugins, or add the "do not cache" to anything coming to the plugin's API path that might resolve this problem: `wp-json/mailchimp-for-woocommerce/v1/member-sync`
-- Lastly, validate that the REST API is working correctly. Using a guest browser, navigate to `/wp-json/mailchimp-for-woocommerce/v1/ping` to check whether or not this feature is turned off for our API path. 
-- If it fails, you must allow anything coming through `/wp-json/mailchimp-for-woocommerce/v1/member-sync` in your firewall.
+This error is associated with a plugin feature which synchronizes customer subscriber statuses between your store and Mailchimp via webhooks. When you navigate directly to a customer's profile, their current status will also be updated.
+
+Here are some steps to troubleshoot and possibly resolve the error:
+
+1. **Update your versions**: Make sure you're using the latest version of the plugin and that you're running the required minimum versions of WordPress, WooCommerce, and PHP.
+2. **Enable Remote Diagnostics**: After confirming your version updates, navigate to the 'Settings' tab of the plugin and enable 'Remote diagnostics'. The plugin will attempt to reactivate the webhook remotely every few hours.
+3. **Check for blocked access**: If the error persists after a few days, it's possible that your hosting provider or firewall service is blocking access from the Mailchimp servers that are trying to verify your webhook. As we don't have access to your hosting environment, we can't verify this ourselves. Please consult with your site host to see if they're blocking anything coming to this endpoint: `wp-json/mailchimp-for-woocommerce/v1/member-sync`
+4. **Disable server-side caching**: Server-side caching might be interfering with the setup. To check, temporarily disable your caching plugins, or add the "do not cache" instruction to anything coming to the plugin's API path, which might solve the issue: `wp-json/mailchimp-for-woocommerce/v1/member-sync`
+5. **Validate REST API**: Lastly, check if the REST API is working correctly. Using a guest browser, navigate to `/wp-json/mailchimp-for-woocommerce/v1/ping` to see if this feature is turned off for our API path.
+6. **Allow through firewall**: If the previous step fails, you'll need to allow anything coming through `/wp-json/mailchimp-for-woocommerce/v1/member-sync` in your firewall.
