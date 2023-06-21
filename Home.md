@@ -1,17 +1,33 @@
-[Mailchimp for WooCommerce](https://wordpress.org/plugins/mailchimp-for-woocommerce/) is a plugin for WordPress, and that syncs e-commerce data between Mailchimp and WooCommerce. 
+# Welcome to the Mailchimp for WooCommerce Wiki
 
-This Wiki is designed to address advanced workflows and features available for developers, and also provide a path to resolving the most common issues we see in the forums.
+Welcome to your one-stop resource for Mailchimp's WooCommerce plugin! This wiki aims to guide you through advanced features and workflows while providing solutions to common issues that may arise during your use of the plugin.
 
-Before getting started, verify you are using the most up-to-date [plugin version](https://wordpress.org/plugins/mailchimp-for-woocommerce/).
+Mailchimp for WooCommerce is a WordPress plugin that syncs e-commerce data between your WooCommerce store and Mailchimp. It opens up a world of advanced marketing capabilities to boost your online store's performance. Before diving in, ensure you're using the most [recent version](https://wordpress.org/plugins/mailchimp-for-woocommerce/) of the plugin.
 
-### Issues
-#### My store isn't syncing
-* Your server might not have `WP CRON` enabled. Enable it or use the CLI option. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode)
-* Your server is using a cache. REDIS, MEMCACHED etc. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Using-Caches)
-* Your server might need to address shared hosting environment issues. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Configuration-for-outbound-IP-address)
-* Your server might be getting blocked by the API gateway Akamai. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Troubleshooting-CURL-Errors)
+## Quick Links
 
-#### The sync is taking a long time to complete
-* For light traffic sites, WP CRON might not be triggered enough by normal traffic. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/WP-CRON-scheduler)
-* Using the CLI version is the recommended approach for any larger store. [docs](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode).
-* High-volume stores should consider using the Action Scheduler's high volume option. [docs](https://actionscheduler.org/perf/).
+* [Advanced Queue Setup In CLI Mode](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode)
+* [Enable or Disable Cookie Filter](https://github.com/mailchimp/mc-woocommerce/wiki/Enable-or-Disable-Cookie-Filter)
+* [Custom Merge Tags](https://github.com/mailchimp/mc-woocommerce/wiki/Custom-Merge-Tags)
+* [Include Exclude Mailchimp Script](https://github.com/mailchimp/mc-woocommerce/wiki/Include-Exclude-Mailchimp-Script)
+* [Using Caches](https://github.com/mailchimp/mc-woocommerce/wiki/Using-Caches)
+* [WP CRON Scheduler](https://github.com/mailchimp/mc-woocommerce/wiki/WP-CRON-scheduler)
+
+Check out the full list of pages on the right-hand side for a comprehensive overview of topics.
+
+## Troubleshooting Common Issues
+
+### Issue: My Store Isn't Syncing
+If your store isn't syncing, the following could be potential causes:
+
+* **WP CRON is disabled:** WP CRON is essential for syncing. If it's disabled, you can enable it or use the more advanced CLI option. [Learn more](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode).
+* **Server Cache:** If your server uses a cache like REDIS or MEMCACHED, it could affect the syncing process. [Learn more](https://github.com/mailchimp/mc-woocommerce/wiki/Using-Caches).
+* **Shared Hosting Environment Issues:** Shared hosting can sometimes cause issues with syncing. [Learn more](https://github.com/mailchimp/mc-woocommerce/wiki/Configuration-for-outbound-IP-address).
+* **API Gateway Blocking:** If your server is being blocked by the API gateway Akamai, it could prevent syncing. [Learn more](https://github.com/mailchimp/mc-woocommerce/wiki/Troubleshooting-CURL-Errors).
+
+### Issue: Syncing Takes a Long Time to Complete
+If syncing is taking longer than expected, consider these potential solutions:
+
+* **Insufficient WP CRON Triggers:** For sites with light traffic, WP CRON might not be triggered enough by normal traffic. [Learn more](https://github.com/mailchimp/mc-woocommerce/wiki/WP-CRON-scheduler).
+* **Use CLI Version:** For larger stores, using the CLI version is recommended to improve syncing speed. [Learn more](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode).
+* **Consider Action Scheduler:** High-volume stores might benefit from using Action Scheduler's high volume option. [Learn more](https://actionscheduler.org/perf/).

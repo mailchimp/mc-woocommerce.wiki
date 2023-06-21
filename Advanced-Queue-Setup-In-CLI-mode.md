@@ -1,28 +1,51 @@
-To optimize the performance of your Mailchimp integration we recommended running the queue in CLI mode.
+# Setting Up Advanced Queue in Command Line Interface (CLI) Mode
 
-## Preparing
-Since version v2.3, we changed the queue processing system to Action Scheduler (http://actionscheduler.org), rendering some of our old functions obsolete. If you are using one of the following constants on your wp-config.php file, you should remove them:
+The following instructions guide you on how to set up an advanced queue in CLI mode for your Mailchimp integration with WooCommerce. 
 
-* `DISABLE_WP_HTTP_WORKER`
-* `MAILCHIMP_USE_CURL`
-* `MAILCHIMP_REST_LOCALHOST`
-* `MAILCHIMP_REST_IP`
-* `MAILCHIMP_DISABLE_QUEUE`
+## Preparation
 
-## Running
+From version v2.3 onwards, we've switched the queue processing system to Action Scheduler, making some of our previous functions redundant. If you have any of the following constants in your `wp-config.php` file, please remove them:
 
-You have 2 options to run the queue process using a cronjob command:
+  * `DISABLE_WP_HTTP_WORKER`
+  * `MAILCHIMP_USE_CURL`
+  * `MAILCHIMP_REST_LOCALHOST`
+  * `MAILCHIMP_REST_IP`
+  * `MAILCHIMP_DISABLE_QUEUE`
 
-1. On a cron schedule every minute: `* * * * * /usr/bin/wp --url=http://yourdomain.com --path=/full/path/to/install/ action-scheduler run --group="mc-woocommerce"`
-2. Using a process manager like Monit or Supervisord: `/usr/bin/wp --url=http://yourdomain.com --path=/full/path/to/install/ run --group="mc-woocommerce"`
+## Running the Queue Process
 
-## Advanced
+You have two options to run the queue process using a cronjob command:
 
-For advanced usage of Mailchimp for Woocommerce/Action Scheduler CLI, please refer to https://actionscheduler.org/wp-cli/. Please Note: Always use the `--group` option: `--group="mc-woocommerce"`
+  1. **Run it on a cron schedule every minute:** Use the following command, replacing "yourdomain.com" with your actual domain, and "/full/path/to/install/" with the full path to your WordPress installation:
 
-## Legacy versions (Prior to v2.3)
-To optimize the performance of your Mailchimp integration we recommended running the queue in CLI mode. First define a constant in your config file define('DISABLE_WP_HTTP_WORKER', true); You have 2 options to run this process:
+    ```
+    * * * * * /usr/bin/wp --url=http://yourdomain.com --path=/full/path/to/install/ action-scheduler run --group="mc-woocommerce"
+    ```
 
-1. On a cron schedule every minute: `* * * * * /usr/bin/wp --url=http://yourdomain.com --path=/full/path/to/install/ queue listen`
-2. Using a process manager like Monit or Supervisord: `/usr/bin/wp --url=http://yourdomain.com --path=/full/path/to/install/ queue listen`
+  2. **Use a process manager like Monit or Supervisord:** The command is similar to the one above, but without the cron schedule:
 
+    ```
+    /usr/bin/wp --url=http://yourdomain.com --path=/full/path/to/install/ run --group="mc-woocommerce"
+    ```
+
+## Advanced Usage
+
+For more advanced uses of the Mailchimp for WooCommerce/Action Scheduler CLI, please refer to the [Action Scheduler documentation](https://actionscheduler.org/wp-cli/). Remember to always use the `--group` option as follows: `--group="mc-woocommerce"`.
+
+## For Legacy Versions (Prior to v2.3)
+
+If you're using a version of the plugin prior to v2.3, it's recommended to run the queue in CLI mode. First, define a constant in your config file as follows: `define('DISABLE_WP_HTTP_WORKER', true);`. Then, you have two options to run this process:
+
+  1. **Run it on a cron schedule every minute:** Use the following command, replacing "yourdomain.com" and "/full/path/to/install/" as explained above:
+
+    ```
+    * * * * * /usr/bin/wp --url=http://yourdomain.com --path=/full/path/to/install/ queue listen
+    ```
+
+  2. **Use a process manager like Monit or Supervisord:** The command is similar to the one above, but without the cron schedule:
+
+    ```
+    /usr/bin/wp --url=http://yourdomain.com --path=/full/path/to/install/ queue listen
+    ```
+
+Remember, these instructions are specifically for legacy versions of the plugin prior to v2.3.
