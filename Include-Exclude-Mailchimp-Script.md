@@ -1,5 +1,3 @@
-# Include or Exclude Mailchimp Script
-
 Welcome to the guide on controlling the inclusion or exclusion of the Mailchimp script in the MailChimp for WooCommerce Integration. This guide will help you understand how to use a developer filter to check whether or not the script should be loaded.
 
 ## Overview

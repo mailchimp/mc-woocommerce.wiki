@@ -1,5 +1,3 @@
-# Other Plugins Capturing Subscriber Status
-
 Welcome to the guide on how other plugins capture subscriber status in the MailChimp for WooCommerce Integration. This guide will help you understand how to submit a user as subscribed when using a third-party plugin for capturing user data.
 
 ## Overview

@@ -1,5 +1,3 @@
-# Webhook Setup Error
-
 Welcome to the guide on troubleshooting the Webhook Setup Error in the MailChimp for WooCommerce Integration. This guide will help you understand the potential issues with your hosting environment that could cause this error and how to resolve them.
 
 ## Overview

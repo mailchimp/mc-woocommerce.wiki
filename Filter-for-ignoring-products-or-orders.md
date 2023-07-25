@@ -1,5 +1,3 @@
-# Filter for Ignoring Products or Orders
-
 Welcome to the guide on using filters to ignore certain products or orders in the MailChimp for WooCommerce Integration. This guide will help you understand how to prevent specific products or orders from being pushed to MailChimp.
 
 ## Overview

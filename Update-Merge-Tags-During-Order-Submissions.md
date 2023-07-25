@@ -1,5 +1,3 @@
-# Update Merge Tags During Order Submissions
-
 Welcome to the guide on Updating Merge Tags During Order Submissions in the MailChimp for WooCommerce Integration. This guide will help you understand how to alter the values being submitted during an order process by adding a custom filter.
 
 ## Overview

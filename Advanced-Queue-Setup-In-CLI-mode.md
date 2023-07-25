@@ -1,5 +1,3 @@
-# Advanced Queue Setup In CLI Mode
-
 Welcome to the guide on setting up an Advanced Queue in Command Line Interface (CLI) Mode for your Mailchimp integration with WooCommerce. This guide will help you understand how to optimize the queue processing system for your specific needs.
 
 ## Overview

@@ -1,5 +1,3 @@
-# Troubleshooting CURL Errors
-
 Welcome to the guide on Troubleshooting CURL Errors in the MailChimp for WooCommerce Integration. This guide will help you understand how to diagnose and resolve issues when your server can't communicate with Mailchimp.
 
 ## Overview

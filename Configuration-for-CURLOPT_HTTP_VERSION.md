@@ -1,5 +1,3 @@
-# Configuration for CURLOPT_HTTP_VERSION
-
 Welcome to the guide on Configuring the CURLOPT_HTTP_VERSION in the MailChimp for WooCommerce Integration. This guide will help you understand how to select a specific HTTP protocol version when using PHP CURL.
 
 ## Overview

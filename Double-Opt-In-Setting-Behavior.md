@@ -1,5 +1,3 @@
-# Understanding the Double Opt-In Setting Behavior
-
 Welcome to this guide on the Double Opt-In Setting Behavior in the MailChimp for WooCommerce Integration. This guide will help you understand how the plugin interacts with the double opt-in setting in your MailChimp list.
 
 ## Overview

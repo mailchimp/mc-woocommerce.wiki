@@ -1,5 +1,3 @@
-# Removing WordPress Actions Filters Added by the Plugin
-
 Welcome to the guide on Removing WordPress Actions Filters Added by the Plugin in the MailChimp for WooCommerce Integration. This guide will help you understand how to customize various plugin functions by using the typical “remove_action” + “add_action” to replace our events with custom functions of your own.
 
 ## Overview

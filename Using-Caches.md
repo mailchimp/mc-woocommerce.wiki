@@ -1,5 +1,3 @@
-# Using Caches
-
 Welcome to the guide on Using Caches in the MailChimp for WooCommerce Integration. This guide will help you understand how to configure your caching plugins appropriately to ensure the most current numbers are displayed on your dashboard.
 
 ## Overview

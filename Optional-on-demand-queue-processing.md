@@ -1,5 +1,3 @@
-# Optional On-Demand Queue Processing
-
 Welcome to the guide on Optional On-Demand Queue Processing in the MailChimp for WooCommerce Integration. This guide will help you understand how to manage the queue processing system in different versions of the plugin.
 
 ## Overview

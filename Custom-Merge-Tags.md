@@ -1,5 +1,3 @@
-# Custom Merge Tags
-
 Welcome to the guide on using Custom Merge Tags in the MailChimp for WooCommerce Integration. This guide will help you understand how to add a custom merge tag into Mailchimp by extending our plugin's capabilities.
 
 ## Overview

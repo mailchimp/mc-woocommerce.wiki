@@ -1,5 +1,3 @@
-# Translation
-
 Welcome to the guide on Translation in the MailChimp for WooCommerce Integration. This guide will help you understand how to translate the plugin using i18n (Internationalization and localization) and the POT files (Portable Object files).
 
 ## Overview

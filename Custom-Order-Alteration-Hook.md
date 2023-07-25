@@ -1,5 +1,3 @@
-# Custom Order Alteration Hook
-
 Welcome to the guide on using the Custom Order Alteration Hook in the MailChimp for WooCommerce Integration. This guide is designed to assist store owners who need to utilize custom order statuses and financial statuses to activate MailChimp Automations. 
 
 ## Overview

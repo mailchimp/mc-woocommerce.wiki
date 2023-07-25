@@ -1,5 +1,3 @@
-# Multisite Setups
-
 Welcome to the guide on Multisite Setups in the MailChimp for WooCommerce Integration. This guide will help you understand how the plugin supports WordPress Multisites and the key points to note.
 
 ## Overview

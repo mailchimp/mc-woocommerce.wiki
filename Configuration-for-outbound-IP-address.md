@@ -1,5 +1,3 @@
-# Configuration for Outbound IP Address
-
 Welcome to the guide on Configuring the Outbound IP Address in the MailChimp for WooCommerce Integration. This guide will help you understand how to specify the outbound IP address used by the plugin to communicate with Akamai, especially when your hosting environment uses multiple IP addresses.
 
 ## Background

@@ -1,5 +1,3 @@
-# WP CRON Scheduler
-
 Welcome to the guide on using the WP CRON Scheduler with the MailChimp for WooCommerce Integration. This guide will help you understand how to configure a cron job that simulates server traffic to activate the WP CRON scheduled events.
 
 ## Overview

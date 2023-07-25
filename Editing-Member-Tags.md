@@ -1,5 +1,3 @@
-# Editing Member Tags
-
 Welcome to the guide on Editing Member Tags in the MailChimp for WooCommerce Integration. This guide will help you understand how to modify the member tags array using the `mailchimp_user_tags` filter.
 
 ## Overview

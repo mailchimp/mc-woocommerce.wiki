@@ -1,5 +1,3 @@
-# Filter on Newsletter Field
-
 Welcome to the guide on Filtering the Newsletter Field in the MailChimp for WooCommerce Integration. This guide will help you understand how to create a function that controls the HTML for the checkbox found on the checkout page.
 
 ## Overview

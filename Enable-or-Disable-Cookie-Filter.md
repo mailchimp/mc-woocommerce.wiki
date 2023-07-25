@@ -1,5 +1,3 @@
-# Enable or Disable Cookie Filter
-
 Welcome to the guide on enabling or disabling the Cookie Filter in the MailChimp for WooCommerce Integration. This guide will help you understand how to control the use of cookies for site shoppers.
 
 ## Overview
