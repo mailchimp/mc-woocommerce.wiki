@@ -1,29 +1,32 @@
-We've had a few requests to disable cookies for site shoppers. We've decided that the best way for our plugin to handle this is by allowing a custom function ( true or false ) for whether or not the cookie should be allowed. 
+# Enable or Disable Cookie Filter
 
-Typically people just request "no" or "yes" to use any cookies, so the easiest way to turn these off would be to return false in this custom filter. We will pass in the cookie name as the only argument if you need to further customize the experience. 
+Welcome to the guide on enabling or disabling the Cookie Filter in the MailChimp for WooCommerce Integration. This guide will help you understand how to control the use of cookies for site shoppers.
 
-Keep in mind that you will lose abandoned cart Automations for all guest customers if you return false on this filter, but logged-in users will pass over as expected. The custom callback is only for cookies used by Mailchimp, which are very limited like:
+## Overview
 
-```
-// cookies used
-// mailchimp_user_email
-// mailchimp_landing_site
-// mailchimp_campaign_id
-// mailchimp_user_previous_email
-// the cookie name will be whatever we're trying to set. return true if allowed, false if not allowed.
+### Cookie Usage
+
+By default, our plugin uses cookies to track cart data and ensure the correct population of the cart for each shopper. These cookies are stored for 30 days. However, we've received requests to disable cookies for site shoppers. To accommodate this, we've implemented a custom function that allows you to control whether or not a cookie should be allowed.
+
+## Code Example
+
+### Disabling Cookies
+
+Here's an example of how to disable cookies:
+
+```php
 function custom_cookie_callback_function($cookie_name) {
     return false;
 }
-
 add_filter( 'mailchimp_allowed_to_use_cookie', 'custom_cookie_callback_function', 10, 1 );
 ```
+Please note that disabling cookies will result in the loss of abandoned cart Automations for all guest customers. However, logged-in users will continue to function as expected.
 
-## Cookies are stored for 30 days.
-
+## Cookie Details
 
 ### mailchimp_user_email
 
-This is the shopper’s email address. We use this to track cart data and also allow Mailchimp to send the shopper back to your site to reload the cart from any device and make sure the cart is populated correctly.
+This is the shopper’s email address. We use this to track cart data and also allow Mailchimp to send the shopper back to your site to reload the cart from any device and ensure the cart is populated correctly.
 
 ### mailchimp_landing_site
 

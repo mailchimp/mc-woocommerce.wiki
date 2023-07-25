@@ -1,27 +1,37 @@
-## My server can't communicate with Mailchimp:
+# Troubleshooting CURL Errors
+
+Welcome to the guide on Troubleshooting CURL Errors in the MailChimp for WooCommerce Integration. This guide will help you understand how to diagnose and resolve issues when your server can't communicate with Mailchimp.
+
+## Overview
+
+### Server Communication Issues
 
 Servers can occasionally be blocked by Akamai - Mailchimp's API gateway service. The most common reason for being blocked is when sites are being served from shared hosting environments.
 
-First, we must test whether or not your server itself has been blocked by the gateway. You'll need to have command line access to finish this task. If you do not have command line access, you will need to reach out to your hosting provider and have them do this for you, or enable it so you can proceed. 
+## Testing Server Communication
 
-### How to test:
+### Steps
 
-Connect to your server's SSH terminal and run the following CURL command.
+1. Connect to your server's SSH terminal and run the following CURL command:
 
-`curl -v -X GET https://{$DATA_CENTER}.api.mailchimp.com/3.0/ecommerce/stores?apikey={$API_KEY}`
+```bash
+curl -v -X GET https://{$DATA_CENTER}.api.mailchimp.com/3.0/ecommerce/stores?apikey={$API_KEY}
+```
 
-1. replace `{$DATA_CENTER}` with your actual data center at Mailchimp. You can see it in your API key.
-2. replace `{$API_KEY}` with your actual API key from Mailchimp.
-3. execute the command
-4. copy the results and **xxxx** out your API key
-5. use this copied text in your support chats with Mailchimp.
+Replace `{$DATA_CENTER}` with your actual data center at Mailchimp. You can see it in your API key. Replace `{$API_KEY}` with your actual API key from Mailchimp.
 
-### Possible outcomes:
+2. Execute the command.
 
-1. You get a valid response `200` status code with a JSON response. This means your server itself can communicate with Mailchimp.
+3. Copy the results and xxxx out your API key.
 
-2. You get an invalid response like a `500+` status code which means your server has been blacklisted by Akamai. 
+4. Use this copied text in your support chats with Mailchimp.
 
-### How to resolve:
+## Possible Outcomes
 
-Resolving number 1 and number 2 often involves the same action, **getting a dedicated IP address**. Typically this resolves the connection instantly. In case your server is still having trouble after a dedicated IP address is added, please [consider this setting](https://github.com/mailchimp/mc-woocommerce/wiki/Configuration-for-outbound-IP-address).
+1. You get a valid response 200 status code with a JSON response. This means your server itself can communicate with Mailchimp.
+
+2. You get an invalid response like a 500+ status code which means your server has been blacklisted by Akamai.
+
+## Resolving Issues
+
+Resolving both outcomes often involves the same action, getting a dedicated IP address. Typically this resolves the connection instantly. In case your server is still having trouble after a dedicated IP address is added, please consider adjusting your settings.

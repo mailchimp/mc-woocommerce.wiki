@@ -1,24 +1,36 @@
-## Why create this feature? 
+# Removing WordPress Actions Filters Added by the Plugin
 
-Advanced users needed a way to customize various plugin functions by using the typical “remove_action” + “add_action” to replace our events with custom functions of their own. Some use cases would be to have full control over rendering the newsletter checkbox - or enabling/disabling Abandoned Cart tracking, etc. Anyone needing to override certain areas of the plugin will have more control and options than before.
+Welcome to the guide on Removing WordPress Actions Filters Added by the Plugin in the MailChimp for WooCommerce Integration. This guide will help you understand how to customize various plugin functions by using the typical “remove_action” + “add_action” to replace our events with custom functions of your own.
 
-## What was our solution?
-We provided a way for users to remove our action by exposing the following classes as globals:  
+## Overview
 
-`MailChimp_WooCommerce_Admin::instance();`
+### Why This Feature?
 
-`MailChimp_Newsletter::instance();`
+Advanced users needed a way to have full control over rendering the newsletter checkbox, enabling/disabling Abandoned Cart tracking, etc. This feature provides more control and options to override certain areas of the plugin without impacting future updates.
 
-`MailChimp_Service::instance();`
+## Solution
 
-Using the **‘singleton pattern’** one can reference the correct object instance while removing actions without having to change the plugin core files, impacting future updates.
+### Exposing Classes as Globals
 
-How to implement? 
+We provided a way for users to remove our action by exposing the following classes as globals:
 
-Please reference the official WordPress documentation for removing filters here.
-
-Example:
+```php
+MailChimp_WooCommerce_Admin::instance();
+MailChimp_Newsletter::instance();
+MailChimp_Service::instance();
 ```
+
+Using the 'singleton pattern', one can reference the correct object instance while removing actions without having to change the plugin core files.
+
+## Implementation
+
+### Removing Filters
+
+Please reference the official WordPress documentation for removing filters [here](https://developer.wordpress.org/reference/functions/remove_filter/).
+
+Here's an example of how to remove an action:
+
+```php
 $service = MailChimp_Newsletter::instance();
 remove_action('woocommerce_register_form', array($service, 'applyNewsletterField'), 10);
 ```

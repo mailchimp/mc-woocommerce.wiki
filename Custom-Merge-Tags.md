@@ -1,29 +1,31 @@
-**Please consult a developer if you are not comfortable editing and writing PHP code yourself.**
+# Custom Merge Tags
 
-Here, we give an **EXAMPLE** of how someone could add a custom merge tag into Mailchimp by extending our plugin's capabilities. 
+Welcome to the guide on using Custom Merge Tags in the MailChimp for WooCommerce Integration. This guide will help you understand how to add a custom merge tag into Mailchimp by extending our plugin's capabilities.
 
-The data format for some MC merge tags has validations to consider. In the case of a phone number, it has to be a string. The way to cast a property to a string in PHP is: `(string) $whatever_variable;`.
+## Overview
 
-Please keep in mind that `get_user_birthday` is NOT a real filter, but is meant to show you a very quick example of how to add dynamic data to your Mailchimp Audience. You may add as many merge tags as your list is configured to use. 
+### Custom Merge Tags
 
-## BIRTHDAY
+Custom merge tags allow you to add dynamic data to your Mailchimp Audience. You can add as many merge tags as your list is configured to use. This guide provides an example of how to add a custom merge tag for a user's birthday.
 
-```
+## Implementation
+
+### Code Example
+
+Here's an example of how to add a custom merge tag for a user's birthday:
+
+```php
 function custom_user_merge_tags($merge_vars, $user) {
-
-       // the date format needs to MATCH the Mailchimp date format otherwise it will fail.
-       $mailchimp_date_format = "m/d";
-
-       // this is an imaginary filter, but let's assume that it returns a date like "2019-09-16"
-       //$user_birthday = apply_filters('get_user_birthday', $user);
-
-       // assign the correct merge tag name, yours may be different.
-       //$merge_vars['BDAY'] = date($mailchimp_date_format, strtotime($user_birthday));
-
-       // return the merge tag array to be submitted.
-       return $merge_vars;
+    // the date format needs to MATCH the Mailchimp date format otherwise it will fail.
+    $mailchimp_date_format = "m/d";
+    // this is an imaginary filter, but let's assume that it returns a date like "2019-09-16"
+    //$user_birthday = apply_filters('get_user_birthday', $user);
+    // assign the correct merge tag name, yours may be different.
+    //$merge_vars['BDAY'] = date($mailchimp_date_format, strtotime($user_birthday));
+    // return the merge tag array to be submitted.
+    return $merge_vars;
 }
-
 add_filter('mailchimp_sync_user_mergetags', 'custom_user_merge_tags', 100, 2);
 ```
 
+Please note that `get_user_birthday` is not a real filter, but is meant to show you a quick example of how to add dynamic data to your Mailchimp Audience.
