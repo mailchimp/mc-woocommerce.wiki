@@ -1,7 +1,3 @@
-# Meta Key Validation Filter During Sync Process
-
-## Welcome to the Guide
-
 This tutorial aims to walk you through the process of utilizing filters to validate meta keys when updating product data. The guide will offer insights into how you can selectively omit certain keys from being added to the Mailchimp sync queue.
 
 ## Why Validate Meta Keys?
