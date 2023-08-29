@@ -2,7 +2,7 @@ This tutorial aims to walk you through the process of utilizing filters to valid
 
 ## Why Validate Meta Keys?
 
-Starting from version x.x, the Mailchimp WooCommerce plugin allows for more granular control over the data that gets synced. This guide elaborates on how to use the `mailchimp_valid_keys` filter function to achieve this.
+Starting from version v3.2, the Mailchimp WooCommerce plugin allows for more granular control over the data that gets synced. This guide elaborates on how to use the `mailchimp_valid_keys` filter function to achieve this.
 
 ## Prerequisites
 
