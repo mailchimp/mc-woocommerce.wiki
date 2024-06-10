@@ -21,8 +21,8 @@ Add the following code snippet to your functions.php file. This snippet hooks al
 
 ```
 add_filter('mailchimp_cookie_data', function($data) {
-    `$data['options']['httponly'] = true;`
-    `return $data;`
+    $data['options']['httponly'] = true;
+    return $data;
 });
 ```
 
