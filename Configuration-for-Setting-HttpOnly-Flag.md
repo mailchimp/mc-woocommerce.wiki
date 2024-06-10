@@ -50,6 +50,4 @@ If you encounter issues after adding the HttpOnly flag:
 
 References
 
-* [WordPress Codex: Plugin API/Action Reference](https://developer.wordpress.org/reference/hooks/send_headers/)
 * [WordPress Support: HttpOnly Flag](https://wordpress.org/support/topic/httponly-flag/)
-* [Mailchimp for WooCommerce Configuration](https://github.com/mailchimp/mc-woocommerce/wiki/Configuration-for-CURLOPT_HTTP_VERSION)
