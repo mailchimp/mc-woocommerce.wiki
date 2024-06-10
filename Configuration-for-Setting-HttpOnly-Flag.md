@@ -19,20 +19,12 @@ Steps
 
 Add the following code snippet to your functions.php file. This snippet hooks allows you to modify the options parameters being used in the setcookie function.
 
-`add_filter('mailchimp_cookie_data', function($data) {`
+```
+add_filter('mailchimp_cookie_data', function($data) {`
     `$data['options']['httponly'] = true;`
     `return $data;`
-`});`
-
-   `function add_httponly_flag_to_cookies($headers) {`
-       `foreach ($headers as $name => $value) {`
-           `if (stripos($value, 'Set-Cookie') === 0) {`
-               `$headers[$name] = $value . '; HttpOnly';`
-           `}`
-       `}`
-       `return $headers;`
-   `}`
-   `add_filter('wp_headers', 'add_httponly_flag_to_cookies');`
+`});
+```
 
 1. Save and upload the file:
 
