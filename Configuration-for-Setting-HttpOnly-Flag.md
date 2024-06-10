@@ -20,10 +20,10 @@ Steps
 Add the following code snippet to your functions.php file. This snippet hooks allows you to modify the options parameters being used in the setcookie function.
 
 ```
-add_filter('mailchimp_cookie_data', function($data) {`
+add_filter('mailchimp_cookie_data', function($data) {
     `$data['options']['httponly'] = true;`
     `return $data;`
-`});
+});
 ```
 
 1. Save and upload the file:
