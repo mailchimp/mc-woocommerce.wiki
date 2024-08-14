@@ -19,10 +19,6 @@ This guide details the setup of an advanced queue in CLI mode for the Mailchimp 
    ```
 
 ## Running the Queue Process
-Define a constant in your config file:
-```php
-define('DISABLE_WP_HTTP_WORKER', true);
-```
 
 ### Manual
 Run the queue manually using WP-CLI:
