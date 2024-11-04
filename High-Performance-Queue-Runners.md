@@ -1,5 +1,3 @@
-# Mailchimp for WooCommerce High-Performance Queue Runners
-
 **Overview**
 
 With the latest update to the Mailchimp for WooCommerce integration (version 4.5), there's now an option to enhance performance by adding more queue runners for the Action Scheduler. This feature is designed to speed up data syncing between WooCommerce and Mailchimp, making it ideal for handling large volumes of customer data efficiently, particularly during the initial synchronization.
