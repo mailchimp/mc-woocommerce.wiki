@@ -21,6 +21,19 @@ function maybe_exclude_product_from_syncing( $product_id ): bool {
 add_filter( 'mailchimp_should_push_product', 'maybe_exclude_product_from_syncing', 10, 1 );
 ```
 
+### Ignoring a Product Variant
+
+Here's an example of how to igore a specific product variant:
+
+```php
+function maybe_exclude_product_variant_from_syncing( $variant_id ): bool {
+    // any logic you may need to perform based on the product variant ID
+    // return false explicitly to ignore the job.
+    return false;
+}
+add_filter( 'mailchimp_should_push_product_variations', 'maybe_exclude_product_variant_from_syncing', 10, 1 );
+```
+
 ### Ignoring an Order
 
 Here's an example of how to ignore a specific order:
