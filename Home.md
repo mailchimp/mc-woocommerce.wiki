@@ -15,6 +15,7 @@ Here are some quick links to guide you through some of the advanced features:
 - [Advanced Queue Setup In CLI Mode](https://github.com/mailchimp/mc-woocommerce/wiki/Advanced-Queue-Setup-In-CLI-mode)
 - [Enable or Disable Cookie Filter](https://github.com/mailchimp/mc-woocommerce/wiki/Enable-or-Disable-Cookie-Filter)
 - [Custom Merge Tags](https://github.com/mailchimp/mc-woocommerce/wiki/Custom-Merge-Tags)
+- [Product-Based Customer Tagging](https://github.com/mailchimp/mc-woocommerce/wiki/Product-Based-Customer-Tagging)
 - [Include Exclude Mailchimp Script](https://github.com/mailchimp/mc-woocommerce/wiki/Include-Exclude-Mailchimp-Script)
 - [Using Caches](https://github.com/mailchimp/mc-woocommerce/wiki/Using-Caches)
 - [WP CRON Scheduler](https://github.com/mailchimp/mc-woocommerce/wiki/WP-CRON-scheduler)
