@@ -27,6 +27,19 @@ function mailchimp_filter_for_checkout_field ($checkbox_html, $status, $label) {
 add_filter('mailchimp_woocommerce_newsletter_field', 'mailchimp_filter_for_checkout_field', 10, 3);
 ```
 
+## Checkout Opt-In Options Filter
+
+Use the `mailchimp_checkout_opt_in_options` filter to extend the choices available for the checkout newsletter opt-in field. Add the following code to your theme's `functions.php` file or a custom plugin:
+
+```php
+add_filter('mailchimp_checkout_opt_in_options', 'edit_checkout_opt_in_options');
+function edit_checkout_opt_in_options( $options ) {
+    $options[] = [ 'label' => esc_html__( 'Hidden, unchecked by default', 'mailchimp-for-woocommerce' ), 'value' => 'hide' ];
+
+    return $options;
+}
+```
+
 ## My Account Page Hook
 
 When a customer has an account, visiting their profile, you can render a new label, or you can even alter the returned HTML to display.
